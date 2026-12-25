@@ -10,11 +10,6 @@ I'm Tobi.
 ## Doing:
 QA, QC, UX, UI, Tech Evangelism
 
- --- 
-
-## Old Profile:
-https://github.com/Tobias-B-Besemer
-
  ---
 
 <!--
@@ -36,3 +31,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
      born 1979.
 <!-- - 😄 Pronouns: ... -->
+
+--- 
+
+## URLs:
+- Homepage: <https://TobiasBBesemer.github.io>
+- Profile: <https://github.com/TobiasBBesemer>
+- Old Profile: <https://github.com/Tobias-B-Besemer>
